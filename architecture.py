@@ -1,14 +1,14 @@
 """AI-Powered Document Processing System — architecture diagram.
 Run: python architecture.py  (outputs architecture.png)
 """
-from diagrams import Diagram, Cluster, Edge
+from diagrams import Cluster, Diagram, Edge
 from diagrams.aws.compute import Lambda
-from diagrams.aws.integration import StepFunctions, SQS
-from diagrams.aws.ml import Textract, Comprehend
-from diagrams.aws.storage import S3
 from diagrams.aws.database import Dynamodb
+from diagrams.aws.integration import SQS, StepFunctions
 from diagrams.aws.management import Cloudwatch
+from diagrams.aws.ml import Comprehend, Textract
 from diagrams.aws.mobile import APIGateway
+from diagrams.aws.storage import S3
 from diagrams.onprem.client import Users
 
 graph_attr = {"fontsize": "18", "bgcolor": "white", "pad": "0.6", "splines": "spline"}

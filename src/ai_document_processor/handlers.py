@@ -6,13 +6,13 @@ import base64
 import binascii
 import json
 import os
-from pathlib import Path
 from datetime import UTC, datetime
+from pathlib import Path
 from uuid import uuid4
 
 from .aws_helpers import client, resource
-from .pipeline import build_payload
 from .extractor import extract_text_from_s3
+from .pipeline import build_payload
 
 
 def _json_response(status_code: int, body: dict) -> dict:

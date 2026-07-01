@@ -7,7 +7,6 @@ from pathlib import Path
 
 from .aws_helpers import client
 
-
 TEXT_EXTENSIONS = {".txt", ".md", ".csv", ".json"}
 
 

@@ -7,7 +7,6 @@ import re
 
 from .aws_helpers import client
 
-
 CLASS_KEYWORDS = {
     "invoice": {"invoice", "total due", "bill to", "vendor"},
     "resume": {"experience", "skills", "education", "certification"},
